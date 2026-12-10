@@ -1,0 +1,13 @@
+Contribuindo com o Connecta Pinhais
+
+Obrigado por querer ajudar! O Connecta Pinhais é um projeto aberto que reúne eventos, mapa e notícias de Pinhais (PR) em um só lugar, para todas as idades. Qualquer ajuda é bem-vinda, de código a revisão de textos e testes.
+Como rodar o projeto
+Necessita Node.js instalado.
+
+bash
+git clone https://github.com/leandrolbbp/Connecta-Pinhais.git
+cd Connecta-Pinhais
+
+npm install
+
+npm run dev
