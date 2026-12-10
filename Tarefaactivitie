@@ -1,0 +1,32 @@
+Tornar a parte web totalmente funcional
+
+O sistema original deixou de funcionar com o passar do tempo e foi remasterizado como protótipo. Para ser apresentado à Prefeitura e usado pela comunidade, a parte web precisa funcionar de ponta a ponta, sem telas quebradas ou funcionalidades incompletas.
+
+Beneficia todas as faixas etárias (famílias, jovens, adultos e pessoas idosas, público original do projeto), que passam a ter eventos, mapa e notícias em um só lugar.
+
+
+ é uma tarefa de conclusão e estabilização da versão web. Para conferir o estado atual:
+
+1. Abrir a página do projeto no navegador.
+2. Percorrer o calendário, o mapa e a lista de notícias.
+3. Anotar o que falha, trava ou está incompleto.
+
+Resultado esperado funcionalidades da web funcionando, sem erros no console do navegador.
+
+Resumo
+nenhum problema referente a parte web detectado, o funcionamento está ok
+
+Resultado esperado:como a instalação não funcionou, decidimos optar pela conclusão da parte que roda a partir do navegador, tornando ela 100% funcional
+
+Resultado obtido:Realizamos os testes de percorrer as páginas, login, validação de email e senhas, agendamentos, geolocalização e verificamos se os temas e amanho das letras eram alterados de acordo com a faixa etária, funcionou perfeitamente 
+e não encontramos erros.
+
+Segue lista de observações
+Calendário mostra os eventos em que a pessoa se inscreveu
+ Mapa pede permissão de localização e mostra a distância atual até o evento
+ Se a localização for negada ou indisponível, aparece uma mensagem clara, sem quebrar a tela
+ Barra lateral de notícias exibe imagens com links que abrem as matérias reais
+ Sem erros no console do navegador nas telas principais
+ Funciona nos principais navegadores (Chrome, Firefox, Edge, Safari)
+ Layout adaptado a tela de celular e de computador
+ Fontes e botões legíveis e fáceis de clicar (acessibilidade)
